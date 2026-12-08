@@ -1,0 +1,8 @@
+HELP DESK TICKETING SYSTEM
+config/       Django project configuration
+helpdesk/     Application models, serializers, permissions, filters, views, tests and routes
+helpdesk/migrations/ Initial database schema and default SLA data migration
+postman/      Complete Postman collection and local environment template
+README.md     Setup, endpoints, database relationships and usage
+requirements.txt
+manage.py
